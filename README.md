@@ -1,4 +1,4 @@
-# advanced-formatting
+# advanced-formatting in math expression
 
 Work with advanced formatting.
 
